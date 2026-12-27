@@ -4,6 +4,7 @@ Application React/Vite qui regroupe deux exercices indépendants :
 
 - **Exercice 1 — Programme CAN Maroc 2025** : chargement du programme, recherche insensible à la casse et données de démonstration si l'API est indisponible.
 - **Exercice 2 — Demandes de formation** : ajout et gestion des demandes avec Redux Toolkit.
+<img width="1168" height="814" alt="Screenshot from 2026-12-27 22-44-30" src="https://github.com/user-attachments/assets/628814fd-8ffd-4227-9bea-2c409afdb181" />
 
 ## Prérequis
 
